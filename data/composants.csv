@@ -1,0 +1,101 @@
+id,nom,type,fournisseur_id
+C001,Roue R-01,roue,F01
+C002,Roue R-02,roue,F02
+C003,Roue R-03,roue,F03
+C004,Roue R-04,roue,F04
+C005,Roue R-05,roue,F05
+C006,Roue R-06,roue,F06
+C007,Roue R-07,roue,F07
+C008,Roue R-08,roue,F08
+C009,Roue R-09,roue,F09
+C010,Roue R-10,roue,F10
+C011,Vitre V-01,vitre,F11
+C012,Vitre V-02,vitre,F12
+C013,Vitre V-03,vitre,F13
+C014,Vitre V-04,vitre,F14
+C015,Vitre V-05,vitre,F15
+C016,Vitre V-06,vitre,F16
+C017,Vitre V-07,vitre,F17
+C018,Vitre V-08,vitre,F18
+C019,Vitre V-09,vitre,F19
+C020,Vitre V-10,vitre,F20
+C021,Moteur M-01,moteur,F21
+C022,Moteur M-02,moteur,F22
+C023,Moteur M-03,moteur,F23
+C024,Moteur M-04,moteur,F24
+C025,Moteur M-05,moteur,F25
+C026,Moteur M-06,moteur,F26
+C027,Moteur M-07,moteur,F27
+C028,Moteur M-08,moteur,F28
+C029,Moteur M-09,moteur,F29
+C030,Moteur M-10,moteur,F30
+C031,Frein FR-01,frein,F01
+C032,Frein FR-02,frein,F02
+C033,Frein FR-03,frein,F03
+C034,Frein FR-04,frein,F04
+C035,Frein FR-05,frein,F05
+C036,Frein FR-06,frein,F06
+C037,Frein FR-07,frein,F07
+C038,Frein FR-08,frein,F08
+C039,Frein FR-09,frein,F09
+C040,Frein FR-10,frein,F10
+C041,Batterie BAT-01,batterie,F11
+C042,Batterie BAT-02,batterie,F12
+C043,Batterie BAT-03,batterie,F13
+C044,Batterie BAT-04,batterie,F14
+C045,Batterie BAT-05,batterie,F15
+C046,Batterie BAT-06,batterie,F16
+C047,Batterie BAT-07,batterie,F17
+C048,Batterie BAT-08,batterie,F18
+C049,Batterie BAT-09,batterie,F19
+C050,Batterie BAT-10,batterie,F20
+C051,Phare PH-01,phare,F21
+C052,Phare PH-02,phare,F22
+C053,Phare PH-03,phare,F23
+C054,Phare PH-04,phare,F24
+C055,Phare PH-05,phare,F25
+C056,Phare PH-06,phare,F26
+C057,Phare PH-07,phare,F27
+C058,Phare PH-08,phare,F28
+C059,Phare PH-09,phare,F29
+C060,Phare PH-10,phare,F30
+C061,Siège S-01,siège,F01
+C062,Siège S-02,siège,F02
+C063,Siège S-03,siège,F03
+C064,Siège S-04,siège,F04
+C065,Siège S-05,siège,F05
+C066,Siège S-06,siège,F06
+C067,Siège S-07,siège,F07
+C068,Siège S-08,siège,F08
+C069,Siège S-09,siège,F09
+C070,Siège S-10,siège,F10
+C071,Volant VO-01,volant,F11
+C072,Volant VO-02,volant,F12
+C073,Volant VO-03,volant,F13
+C074,Volant VO-04,volant,F14
+C075,Volant VO-05,volant,F15
+C076,Volant VO-06,volant,F16
+C077,Volant VO-07,volant,F17
+C078,Volant VO-08,volant,F18
+C079,Volant VO-09,volant,F19
+C080,Volant VO-10,volant,F20
+C081,Pare-chocs PC-01,pare-chocs,F21
+C082,Pare-chocs PC-02,pare-chocs,F22
+C083,Pare-chocs PC-03,pare-chocs,F23
+C084,Pare-chocs PC-04,pare-chocs,F24
+C085,Pare-chocs PC-05,pare-chocs,F25
+C086,Pare-chocs PC-06,pare-chocs,F26
+C087,Pare-chocs PC-07,pare-chocs,F27
+C088,Pare-chocs PC-08,pare-chocs,F28
+C089,Pare-chocs PC-09,pare-chocs,F29
+C090,Pare-chocs PC-10,pare-chocs,F30
+C091,Boîte de vitesses BV-01,boîte de vitesses,F01
+C092,Boîte de vitesses BV-02,boîte de vitesses,F02
+C093,Boîte de vitesses BV-03,boîte de vitesses,F03
+C094,Boîte de vitesses BV-04,boîte de vitesses,F04
+C095,Boîte de vitesses BV-05,boîte de vitesses,F05
+C096,Boîte de vitesses BV-06,boîte de vitesses,F06
+C097,Boîte de vitesses BV-07,boîte de vitesses,F07
+C098,Boîte de vitesses BV-08,boîte de vitesses,F08
+C099,Boîte de vitesses BV-09,boîte de vitesses,F09
+C100,Boîte de vitesses BV-10,boîte de vitesses,F10

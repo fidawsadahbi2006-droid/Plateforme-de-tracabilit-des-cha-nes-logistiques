@@ -1,0 +1,6 @@
+simulation,cible,composants,produits,lots,voitures
+1 - Plus gros rappel (composant),C054 - Phare PH-04,1,9,27,16347
+2 - Plus petit rappel (composant),C070 - Siège S-10,1,1,3,1110
+3 - Rappel moyen (composant),C046 - Batterie BAT-06,1,6,18,7625
+4 - Fournisseur le plus impactant,F02 - Casa Composants,4,22,66,46998
+5 - Fournisseur le moins impactant,F22 - Munich Capteurs,3,7,21,10906
